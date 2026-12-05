@@ -1,0 +1,95 @@
+﻿Thoi_gian_UTC7,Hang_muc_Bang_5_3,Chi_tiet_do,Gia_tri_ghi_nhan,Ket_qua
+2026-11-25 05:33:21 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=86.5%, AI=572.5ms)",ĐẠT
+2026-11-25 05:33:30 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=88.8%, AI=558.3ms)",ĐẠT
+2026-11-25 05:33:43 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 60%),"PLASTIC (conf=90.2%, AI=581.9ms)",ĐẠT
+2026-11-25 05:33:48 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.09s | Nhựa:0%(54.7cm) | Giấy:100%(16.1cm) | KL/TT:100%(16.4cm),ĐẠT
+2026-11-25 05:34:16 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 60%),"PLASTIC (conf=95.5%, AI=589.3ms)",ĐẠT
+2026-11-25 05:34:21 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.12s | Nhựa:0%(39.0cm) | Giấy:27%(33.1cm) | KL/TT:100%(18.1cm),ĐẠT
+2026-11-25 05:34:25 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 60%),"METAL_GLASS (conf=94.8%, AI=651.9ms)",ĐẠT
+2026-11-25 05:34:30 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại METAL_GLASS -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.16s | Nhựa:4%(37.3cm) | Giấy:45%(29.9cm) | KL/TT:100%(18.1cm),ĐẠT
+2026-11-25 17:14:44 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=49.0%, AI=615.2ms)",ĐẠT
+2026-11-25 17:14:49 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 60%),"PLASTIC (conf=92.1%, AI=622.2ms)",ĐẠT
+2026-11-25 17:14:55 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.15s | Nhựa:0%(38.7cm) | Giấy:49%(29.1cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 17:15:03 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 60%),"METAL_GLASS (conf=85.2%, AI=606.4ms)",ĐẠT
+2026-11-25 17:15:08 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại METAL_GLASS -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.13s | Nhựa:0%(40.4cm) | Giấy:45%(29.9cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 17:15:29 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=89.7%, AI=541.0ms)",ĐẠT
+2026-11-25 17:15:38 +0700,Điều khiển thủ công,Kích hoạt nút mở ngăn PAPER_CARDBOARD trên Web App,Phản hồi API: 0.34 ms,ĐẠT
+2026-11-25 17:15:41 +0700,Reset hệ thống,Nhấn nút Reset bộ đếm & trạng thái trên Web App,Phản hồi API: 0.04 ms,ĐẠT
+2026-11-25 17:16:10 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=88.9%, AI=623.2ms)",ĐẠT
+2026-11-25 17:16:22 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=87.7%, AI=586.1ms)",ĐẠT
+2026-11-25 17:18:13 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=93.3%, AI=597.0ms)",ĐẠT
+2026-11-25 17:18:38 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=93.0%, AI=640.8ms)",ĐẠT
+2026-11-25 17:19:05 +0700,Reset hệ thống,Nhấn nút Reset bộ đếm & trạng thái trên Web App,Phản hồi API: 0.04 ms,ĐẠT
+2026-11-25 18:43:38 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 60%),"PLASTIC (conf=62.8%, AI=649.8ms)",ĐẠT
+2026-11-25 18:43:43 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.16s | Nhựa:7%(36.8cm) | Giấy:100%(16.1cm) | KL/TT:100%(16.1cm),ĐẠT
+2026-11-25 18:44:00 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PAPER_CARDBOARD (conf=71.5%, AI=504.0ms)",ĐẠT
+2026-11-25 18:44:05 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PAPER_CARDBOARD -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.01s | Nhựa:2%(37.6cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:44:09 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"METAL_GLASS (conf=92.5%, AI=554.3ms)",ĐẠT
+2026-11-25 18:44:14 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại METAL_GLASS -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.06s | Nhựa:9%(36.4cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:44:18 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PAPER_CARDBOARD (conf=88.1%, AI=448.5ms)",ĐẠT
+2026-11-25 18:44:24 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PAPER_CARDBOARD -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.70s | Nhựa:9%(36.4cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:44:29 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PLASTIC (conf=72.5%, AI=509.6ms)",ĐẠT
+2026-11-25 18:44:34 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.05s | Nhựa:9%(36.4cm) | Giấy:100%(16.5cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:44:45 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"METAL_GLASS (conf=94.9%, AI=556.3ms)",ĐẠT
+2026-11-25 18:44:50 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại METAL_GLASS -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.08s | Nhựa:9%(36.4cm) | Giấy:100%(19.1cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:44:57 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"METAL_GLASS (conf=95.8%, AI=510.0ms)",ĐẠT
+2026-11-25 18:45:02 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại METAL_GLASS -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.04s | Nhựa:9%(36.4cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:45:05 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PAPER_CARDBOARD (conf=93.0%, AI=568.5ms)",ĐẠT
+2026-11-25 18:45:11 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PAPER_CARDBOARD -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.18s | Nhựa:2%(37.6cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:45:14 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"METAL_GLASS (conf=87.3%, AI=564.7ms)",ĐẠT
+2026-11-25 18:45:19 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại METAL_GLASS -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.14s | Nhựa:2%(37.6cm) | Giấy:100%(16.5cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:45:23 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"METAL_GLASS (conf=94.8%, AI=496.4ms)",ĐẠT
+2026-11-25 18:45:28 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại METAL_GLASS -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.21s | Nhựa:2%(37.6cm) | Giấy:100%(16.5cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:45:36 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"METAL_GLASS (conf=94.0%, AI=514.2ms)",ĐẠT
+2026-11-25 18:45:41 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại METAL_GLASS -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.01s | Nhựa:2%(37.6cm) | Giấy:100%(16.5cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:45:45 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=44.6%, AI=667.9ms)",ĐẠT
+2026-11-25 18:45:54 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PLASTIC (conf=86.7%, AI=553.0ms)",ĐẠT
+2026-11-25 18:45:59 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.08s | Nhựa:9%(36.4cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:46:05 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"METAL_GLASS (conf=94.7%, AI=623.0ms)",ĐẠT
+2026-11-25 18:46:10 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại METAL_GLASS -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.15s | Nhựa:9%(36.4cm) | Giấy:100%(17.8cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:46:13 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PLASTIC (conf=98.7%, AI=566.8ms)",ĐẠT
+2026-11-25 18:46:18 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.07s | Nhựa:9%(36.4cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:46:24 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PLASTIC (conf=99.1%, AI=515.2ms)",ĐẠT
+2026-11-25 18:46:29 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.02s | Nhựa:6%(36.9cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:46:32 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PAPER_CARDBOARD (conf=87.9%, AI=507.6ms)",ĐẠT
+2026-11-25 18:46:38 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PAPER_CARDBOARD -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.01s | Nhựa:6%(36.9cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:46:41 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=55.4%, AI=526.2ms)",ĐẠT
+2026-11-25 18:46:50 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=50.2%, AI=482.8ms)",ĐẠT
+2026-11-25 18:46:59 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=48.0%, AI=479.1ms)",ĐẠT
+2026-11-25 18:47:04 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PLASTIC (conf=92.3%, AI=551.4ms)",ĐẠT
+2026-11-25 18:47:09 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.10s | Nhựa:0%(41.3cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:47:13 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"METAL_GLASS (conf=96.6%, AI=541.1ms)",ĐẠT
+2026-11-25 18:47:18 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại METAL_GLASS -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.08s | Nhựa:0%(44.8cm) | Giấy:100%(16.5cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:47:23 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"METAL_GLASS (conf=95.0%, AI=508.1ms)",ĐẠT
+2026-11-25 18:47:28 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại METAL_GLASS -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.02s | Nhựa:0%(41.8cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:47:36 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=53.5%, AI=503.8ms)",ĐẠT
+2026-11-25 18:47:44 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=56.0%, AI=502.1ms)",ĐẠT
+2026-11-25 18:47:48 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PLASTIC (conf=85.0%, AI=525.1ms)",ĐẠT
+2026-11-25 18:47:53 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.03s | Nhựa:9%(36.4cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:47:57 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PLASTIC (conf=80.8%, AI=496.1ms)",ĐẠT
+2026-11-25 18:48:02 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 5.97s | Nhựa:9%(36.4cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:48:06 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PLASTIC (conf=94.2%, AI=474.8ms)",ĐẠT
+2026-11-25 18:48:11 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.00s | Nhựa:9%(36.4cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:48:15 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PLASTIC (conf=98.6%, AI=535.6ms)",ĐẠT
+2026-11-25 18:48:20 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.04s | Nhựa:6%(36.9cm) | Giấy:100%(16.5cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:48:26 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PLASTIC (conf=98.5%, AI=501.7ms)",ĐẠT
+2026-11-25 18:48:31 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.01s | Nhựa:9%(36.4cm) | Giấy:100%(16.5cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:48:41 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PAPER_CARDBOARD (conf=88.5%, AI=488.8ms)",ĐẠT
+2026-11-25 18:48:46 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PAPER_CARDBOARD -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.00s | Nhựa:9%(36.4cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:49:01 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PLASTIC (conf=97.1%, AI=491.5ms)",ĐẠT
+2026-11-25 18:49:06 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.00s | Nhựa:0%(50.6cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:49:19 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=61.5%, AI=500.0ms)",ĐẠT
+2026-11-25 18:49:26 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PAPER_CARDBOARD (conf=85.8%, AI=701.4ms)",ĐẠT
+2026-11-25 18:49:31 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PAPER_CARDBOARD -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.24s | Nhựa:0%(43.4cm) | Giấy:100%(16.5cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:49:34 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PAPER_CARDBOARD (conf=77.9%, AI=592.0ms)",ĐẠT
+2026-11-25 18:49:39 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PAPER_CARDBOARD -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.13s | Nhựa:0%(43.4cm) | Giấy:100%(17.8cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:49:44 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=63.2%, AI=489.6ms)",ĐẠT
+2026-11-25 18:49:51 +0700,Trạng thái khay rỗng,Kiểm tra ROI không có vật (ESP32_SENSOR),"NOTHING (conf=62.8%, AI=569.8ms)",ĐẠT
+2026-11-25 18:49:55 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PAPER_CARDBOARD (conf=77.2%, AI=480.3ms)",ĐẠT
+2026-11-25 18:50:00 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PAPER_CARDBOARD -> Gạt servo -> Đo lại HC-SR04,Chu trình: 5.98s | Nhựa:0%(50.6cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:50:04 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PAPER_CARDBOARD (conf=87.8%, AI=479.0ms)",ĐẠT
+2026-11-25 18:50:09 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PAPER_CARDBOARD -> Gạt servo -> Đo lại HC-SR04,Chu trình: 5.98s | Nhựa:0%(50.6cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:50:14 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"PLASTIC (conf=77.2%, AI=499.1ms)",ĐẠT
+2026-11-25 18:50:19 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại PLASTIC -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.02s | Nhựa:9%(36.4cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
+2026-11-25 18:50:23 +0700,Kích hoạt phân loại tự động,Cảm biến HC-SR04 kích hoạt -> ROI 75% (ngưỡng >= 70%),"METAL_GLASS (conf=86.2%, AI=525.2ms)",ĐẠT
+2026-11-25 18:50:29 +0700,Cơ cấu ba ngăn & Chu trình toàn phần,Phân loại METAL_GLASS -> Gạt servo -> Đo lại HC-SR04,Chu trình: 6.05s | Nhựa:0%(52.4cm) | Giấy:100%(16.2cm) | KL/TT:100%(16.5cm),ĐẠT
