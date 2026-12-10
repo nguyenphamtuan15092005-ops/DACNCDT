@@ -6,9 +6,9 @@ import serial.tools.list_ports
 
 JETSON_IP = "192.168.1.14"
 JETSON_URL = f"http://{JETSON_IP}:5000"
-SERIAL_PORT = "AUTO"  # Có thể điền cứng "COM5" nếu muốn
+SERIAL_PORT = "AUTO"
 BAUD_RATE = 115200
-POLL_INTERVAL_SEC = 0.12  # Kiểm tra lệnh từ Camera Real-time mỗi 120ms
+POLL_INTERVAL_SEC = 0.12
 
 
 def find_esp32_port():
@@ -43,6 +43,23 @@ def http_post(path: str, payload: dict, timeout: float = 3.0):
         return json.loads(resp.read().decode("utf-8"))
 
 
+def parse_horizontal_levels(levels_raw: str):
+    parts = levels_raw.split(",")
+    if len(parts) != 6:
+        return None
+    f1, d1 = int(parts[0]), float(parts[1])
+    f2, d2 = int(parts[2]), float(parts[3])
+    f3, d3 = int(parts[4]), float(parts[5])
+    return {
+        "levels_raw": levels_raw,
+        "bins": {
+            "PLASTIC": {"full": bool(f1), "percent": 100 if f1 == 1 else 0, "dist_cm": d1},
+            "PAPER_CARDBOARD": {"full": bool(f2), "percent": 100 if f2 == 1 else 0, "dist_cm": d2},
+            "METAL_GLASS": {"full": bool(f3), "percent": 100 if f3 == 1 else 0, "dist_cm": d3},
+        },
+    }
+
+
 def main():
     port = find_esp32_port()
     if not port:
@@ -53,13 +70,10 @@ def main():
         ser = serial.Serial(port, BAUD_RATE, timeout=0.05)
     except serial.SerialException as e:
         print(f"[LỖI MỞ CỔNG {port}] {e}")
-        print("-> Hãy tắt Serial Monitor của Arduino IDE hoặc đóng terminal đang chiếm cổng COM này rồi chạy lại!")
         return
 
     print(f"[BRIDGE] Đã kết nối ESP32-S3 tại {port} ({BAUD_RATE} bps) <-> Jetson {JETSON_URL}")
     time.sleep(1.5)
-
-    # Yêu cầu ESP32-S3 đo và gửi mức đầy 3 ngăn ngay lúc vừa mở Bridge
     ser.write(b"GET_LEVELS\n")
 
     esp32_ready = True
@@ -67,7 +81,6 @@ def main():
 
     while True:
         try:
-            # 1. Đọc toàn bộ phản hồi từ ESP32-S3 gửi lên PC
             while ser.in_waiting > 0:
                 raw_line = ser.readline().decode("utf-8", errors="ignore").strip()
                 if not raw_line:
@@ -77,8 +90,16 @@ def main():
 
                 if raw_line.startswith("LEVELS:"):
                     levels_payload = raw_line.split(":", 1)[1].strip()
-                    http_post("/api/levels", {"levels_raw": levels_payload})
-                    print(f"[PC -> JETSON] Đồng bộ mức đầy 3 ngăn: {levels_payload}")
+                    parsed = parse_horizontal_levels(levels_payload)
+                    if parsed:
+                        http_post("/api/levels", parsed)
+                        b = parsed["bins"]
+                        print(
+                            f"[PC -> JETSON] Trạng thái 3 ngăn: "
+                            f"Nhựa={'ĐẦY' if b['PLASTIC']['full'] else 'TRỐNG'} ({b['PLASTIC']['dist_cm']}cm) | "
+                            f"Giấy={'ĐẦY' if b['PAPER_CARDBOARD']['full'] else 'TRỐNG'} ({b['PAPER_CARDBOARD']['dist_cm']}cm) | "
+                            f"Kim loại={'ĐẦY' if b['METAL_GLASS']['full'] else 'TRỐNG'} ({b['METAL_GLASS']['dist_cm']}cm)"
+                        )
 
                 elif raw_line.startswith("ACK:SORTED:"):
                     esp32_ready = True
@@ -88,7 +109,6 @@ def main():
                 elif raw_line == "STATUS:READY":
                     esp32_ready = True
 
-            # 2. Khi ESP32 đang rảnh, hỏi Jetson xem Camera Real-time đã chốt được rác chưa
             now = time.time()
             if esp32_ready and (now - last_poll_time >= POLL_INTERVAL_SEC):
                 last_poll_time = now
