@@ -7,12 +7,14 @@ Dataset: https://drive.google.com/file/d/1849rvuimSTtpAFbcTa7WeflSmm5H0ZEm/view?
 My models: https://drive.google.com/file/d/1lPa_vXNIjnXWm2nNDIdOyx1j1PK2msHp/view?usp=drive_link
 
 1. TONG QUAN & KIEN TRUC HE THONG
+
 He thong ung dung Thi giac may tinh tai bien (NVIDIA Jetson Nano) ket hop vi dieu
 khien ESP32-S3 va mach dieu khien xung PCA9685 de phan loai tu dong 3 nhom rac
 tai che (Nhua, Giay/Bia, Kim loai/Thuy tinh) theo thoi gian thuc, dong thoi giam
 sat muc day va thong ke tren Web Dashboard.
 
 Luong du lieu 3 lop:
+
 [Camera CSI IMX219] -> [Jetson Nano: ONNX + Flask Web] <--(HTTP/LAN)--> [PC Bridge] <--(UART 115200)--> [ESP32-S3 + PCA9685]
 
 - Jetson Nano (app_c.py): Nhan dien Real-time (ROI 75%, loc on dinh 3 frame,
@@ -23,6 +25,8 @@ Luong du lieu 3 lop:
   doc 3 cam bien sieu am HC-SR04 lap ngang (loc trung vi 9 mau).
 
 2. SO DO DAU NOI PHAN CUNG (PINOUT)
+
+   
 - PCA9685 (Dia chi 0x40): SDA = GPIO 4 | SCL = GPIO 5 | Nguon rieng 5V-3A
 - Servo Cua trai (Kenh 1 PCA9685): Dong = 90 do | Mo = 30 do
 - Servo Cua phai (Kenh 4 PCA9685): Dong = 90 do | Mo = 150 do
@@ -32,10 +36,15 @@ Luong du lieu 3 lop:
 - HC-SR04 Ngan 3 (Kim loai): TRIG 3 / ECHO 46 (Lap ngang, nguong day <= 5.0 cm)
 
 3. CAU TRUC THU MUC & KHOI CHAY
+
+
 AIoT-SmartBin/
   |- firmware_esp32/logic1.ino   (Nap qua Arduino IDE cho ESP32-S3)
   |- pc_bridge/bridge_pc.py      (Chay: python bridge_pc.py)
   |- jetson_ai/app_c.py          (Chay: python3 app_c.py -> Web port 5000)
+
+
+
 
 TIEN DO THUC HIEN CONG VIEC (14 TUAN)
 
