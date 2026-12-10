@@ -31,9 +31,9 @@ Luong du lieu 3 lop:
 - Servo Cua trai (Kenh 1 PCA9685): Dong = 90 do | Mo = 30 do
 - Servo Cua phai (Kenh 4 PCA9685): Dong = 90 do | Mo = 150 do
 - Servo Dieu huong (Kenh 14 PCA9685): Nhua = 5 do | Giay (Home) = 90 do | Kim loai = 175 do
-- HC-SR04 Ngan 1 (Nhua): TRIG 14 / ECHO 13 (Lap ngang, nguong day <= 1.5 cm)
-- HC-SR04 Ngan 2 (Giay): TRIG 11 / ECHO 10 (Lap ngang, nguong day <= 5.0 cm)
-- HC-SR04 Ngan 3 (Kim loai): TRIG 3 / ECHO 46 (Lap ngang, nguong day <= 5.0 cm)
+- HC-SR04 Ngan 1 (Nhua): TRIG 14 / ECHO 13 
+- HC-SR04 Ngan 2 (Giay): TRIG 11 / ECHO 10 
+- HC-SR04 Ngan 3 (Kim loai): TRIG 3 / ECHO 46
 
 3. CAU TRUC THU MUC & KHOI CHAY
 
